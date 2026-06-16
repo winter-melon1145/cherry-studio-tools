@@ -27,7 +27,7 @@
 
 ### Cherry Studio 魔改版使用说明
 
-1. 解压 `CherryStudio-Mod.zip`，运行 `Cherry Studio.exe`。
+1. 解压 `cherry-studio-branch.zip`，运行 `Cherry Studio.exe`。
 2. 点击“导入”按钮，选择你准备好的 Markdown 文件（格式见下）。
 3. 支持批量导入，可勾选“合并到同一个助手”。
 
@@ -52,18 +52,17 @@
   :::
   1+1等于2。
 
-开源协议
-
+### 开源协议
 本项目基于 GPL-3.0 开源协议，欢迎 Star、Fork、提 Issue。
 
-免责声明
+### 免责声明
 本工具仅供学习交流使用，请勿用于非法用途。
 
 使用前请务必备份原始数据，因操作不当导致的数据丢失本工具不承担责任。
 
 转换器不会联网上传任何隐私数据，请放心使用。
 
-致谢
-Cherry Studio 原版项目
+### 致谢
+[Cherry Studio 原版项目](https://github.com/CherryHQ/cherry-studio)
 
-Chatbox 对话工具
+[Chatbox 对话工具](https://chatboxai.app/zh)
