@@ -1,0 +1,15 @@
+/* 简单重置样式，无需复杂 */
+button {
+  cursor: pointer;
+  padding: 6px 12px;
+  border-radius: 4px;
+  border: 1px solid #ccc;
+  background: #f0f0f0;
+}
+button:hover {
+  background: #e0e0e0;
+}
+textarea {
+  resize: vertical;
+  font-family: monospace;
+}
